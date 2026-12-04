@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 3 - melonJS & Dual-State Pacman</title>
+  </head>
+  <body style="margin:0; background:#050811; color:#e2e8f0; font-family:system-ui,sans-serif;">
+    <div id="dual-workspace" style="display:flex; gap:16px; align-items:flex-start; flex-wrap:wrap; padding:12px;">
+      <div id="screen"></div>
+      <div>
+        <canvas id="pacman-canvas" width="360" height="360" style="border:2px solid #facc15; background:#090d16;"></canvas>
+        <div id="hud" style="margin-top:8px; font-family:monospace; color:#e2e8f0; background:#111827; padding:8px 12px; border-radius:6px;">
+          State: <span id="game-state">PATROL</span> | Pos: <span id="coords">x: 180, y: 180</span>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/index.ts"></script>
+  </body>
+</html>
